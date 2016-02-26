@@ -2,6 +2,8 @@
 
 ### Connecting containers (networking)
 
+**NOTE: Check out [dream](https://github.com/studiolift/dream) for a fancy, low maintenance option**
+
 For simple development environments, a neat way to handle this is to put your connected containers on the same network, and give them simple fixed container names.
 
 First create your network (for example, we'll use the name `myapps`): `docker-machine network create myapps`
